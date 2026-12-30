@@ -8,7 +8,7 @@ on:
   workflow_dispatch:
     inputs:
       publish:
-        description: "Publish this main revision to gh-pages"
+        description: "Publish this main revision to GitHub Pages"
         required: true
         type: boolean
         default: false
@@ -71,23 +71,24 @@ jobs:
           path: _site/
           retention-days: 7
           if-no-files-found: error
+      - name: Prepare GitHub Pages artifact
+        if: github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/main' && inputs.publish == true
+        uses: actions/upload-pages-artifact@v4
+        with:
+          path: _site
 
   publish:
     if: github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/main' && inputs.publish == true
     needs: build
     runs-on: ubuntu-latest
     permissions:
-      contents: write
-    concurrency: publish-gh-pages
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    concurrency: publish-github-pages
     steps:
-      - uses: actions/checkout@v7
-      - uses: actions/download-artifact@v7
-        with:
-          name: site-preview
-          path: _site
       - name: Publish reviewed site
-        uses: JamesIves/github-pages-deploy-action@v4
-        with:
-          branch: gh-pages
-          folder: _site
-          force: false
+        id: deployment
+        uses: actions/deploy-pages@v4

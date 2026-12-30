@@ -231,6 +231,14 @@ exclude:
   - lighthouse_results/
   - package.json
   - package-lock.json
+  - assets/rendercv/
+  - assets/pdf/example_pdf.pdf
+  - assets/video/tutorial_al_folio.mp4
+  - assets/video/pexels-engin-akyurt-6069112-960x540-30fps.mp4
+  - assets/plotly/demo.html
+  - assets/img/prof_pic.jpg
+  - assets/img/prof_pic_color.png
+  - assets/audio/epicaly-short-113909.mp3
   - assets/html/relativity.html
   - assets/json/resume.json
   - purgecss.config.js
@@ -697,4 +705,3 @@ jsonresume:
   - languages
   - interests
   - references
-

@@ -19,7 +19,7 @@
 
 ## 手動公開の手順
 
-1. [Actions](https://github.com/DaichiK0101/daichik0101.github.io/actions/workflows/deploy.yml) の対象コミットとビルド結果を確認する。通常の更新では `build` だけを実行し、`publish` はスキップする。
-2. 公開指示があったら、レビュー済みの版と `main` の最新コミットが一致することを確認する。Run workflow で `main` を選び、`Publish this main revision to gh-pages` にチェックを入れて実行する。
-3. 初回は `gh-pages` 生成後に Settings → Pages で Deploy from a branch → `gh-pages` → `/ (root)` を設定する。公開元に `main` を選ばない。以降も公開用ブランチは手動公開時だけ更新する。
+1. [Actions](https://github.com/DaichiK0101/daichik0101.github.io/actions/workflows/deploy.yml) で対象コミットとビルド結果を確認する。通常の更新では `build` で確認用の `site-preview` を生成し、`publish` をスキップする。
+2. 公開指示があったら、レビュー済みの版と `main` の最新コミットが一致することを確認する。Settings → Pages の Source は GitHub Actions のままにする。ブランチからの自動公開に変更しない。
+3. Build site and publish manually → Run workflow で `main` を選び、`Publish this main revision to GitHub Pages` にチェックを入れて実行する。チェックを外した手動実行はビルドのみ。
 4. 公開URLで実際に反映された内容と主要リンクを確認し、公開したコミットを報告する。ビルド成功だけで公開済みとは判断しない。
