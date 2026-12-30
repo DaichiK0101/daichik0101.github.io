@@ -1,5 +1,9 @@
 # Agent Guidelines for al-folio (v1.x)
 
+## Daichi Kato's site
+
+Read [the site editing policy](docs/SITE-EDITING.md) before editing. For this personal site, edits go to `main` and publication is a separate manual action. Only publish on an explicit request to make the site public. Keep the Pages source off `main`. The site uses an empty base URL at the domain root. These site settings supersede the upstream demo settings below.
+
 **This file is the authoritative entry point for coding agents working in this repo.** Read it before making any change. It is intentionally short and tool-neutral; it links to the one place each longer-form fact lives.
 
 `al-folio` v1.x is a **thin Jekyll starter, not a theme**. This repo owns starter wiring, example content, docs, and cross-plugin tests. All runtime — layouts, includes, Sass, Liquid tags, filters, feature JS — lives in versioned gems published under [`al-org-dev`](https://github.com/al-org-dev).
