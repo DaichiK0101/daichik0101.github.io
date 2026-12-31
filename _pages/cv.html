@@ -7,49 +7,56 @@ nav_order: 4
 ---
 
 <link rel="stylesheet" href="/assets/css/kato.css" />
+<script src="/assets/js/kato-language.js" defer></script>
 <div class="dk">
-  <h1>curriculum vitae</h1>
+  <div class="dk-language" role="group" aria-label="Language / 言語" hidden>
+    <button type="button" data-language="ja" lang="ja" aria-pressed="false">日本語</button>
+    <span aria-hidden="true">/</span>
+    <button type="button" data-language="en" lang="en" aria-pressed="true">English</button>
+  </div>
+  <h1 data-ja="経歴">curriculum vitae</h1>
   <p class="dk-intro">
-    Daichi Kato &nbsp;·&nbsp; <a href="https://kdb.iimc.kyoto-u.ac.jp/profile/en.c0f78f1fd0368902.html">Kyoto University profile ↗</a>
+    Daichi Kato &nbsp;·&nbsp;
+    <a href="https://kdb.iimc.kyoto-u.ac.jp/profile/en.c0f78f1fd0368902.html" data-ja="京都大学 研究者情報 ↗">Kyoto University profile ↗</a>
   </p>
   <div class="dk-cv">
     <div class="dk-sectionhead">
-      <h2>appointments</h2>
+      <h2 data-ja="職歴">appointments</h2>
     </div>
     <div class="dk-line">
-      <time>Dec 2020 – present</time>
-      <div>Assistant Professor, Graduate School of Engineering, Kyoto University</div>
+      <time data-ja="2020年12月〜現在">Dec 2020 – present</time>
+      <div data-ja="京都大学大学院工学研究科 助教">Assistant Professor, Graduate School of Engineering, Kyoto University</div>
     </div>
     <div class="dk-line">
-      <time>Oct 2021 – Mar 2024</time>
-      <div>JST PRESTO Researcher (concurrent appointment)</div>
+      <time data-ja="2021年10月〜2024年3月">Oct 2021 – Mar 2024</time>
+      <div data-ja="JST さきがけ研究者（兼任）">JST PRESTO Researcher (concurrent appointment)</div>
     </div>
     <div class="dk-line">
-      <time>Apr 2018 – Nov 2020</time>
-      <div>JSPS Research Fellow (DC1), Kyoto University</div>
+      <time data-ja="2018年4月〜2020年11月">Apr 2018 – Nov 2020</time>
+      <div data-ja="日本学術振興会 特別研究員（DC1）、京都大学">JSPS Research Fellow (DC1), Kyoto University</div>
     </div>
     <div class="dk-sectionhead">
-      <h2>education</h2>
+      <h2 data-ja="学歴">education</h2>
     </div>
     <div class="dk-line">
       <time>2020</time>
-      <div>Doctor of Engineering, Kyoto University</div>
+      <div data-ja="京都大学 博士（工学）">Doctor of Engineering, Kyoto University</div>
     </div>
     <div class="dk-line">
       <time>2018</time>
-      <div>Master of Engineering, Kyoto University</div>
+      <div data-ja="京都大学 修士（工学）">Master of Engineering, Kyoto University</div>
     </div>
     <div class="dk-line">
       <time>2016</time>
-      <div>Department of Industrial Chemistry, Kyoto University</div>
+      <div data-ja="京都大学工学部 工業化学科">Department of Industrial Chemistry, Kyoto University</div>
     </div>
     <div class="dk-sectionhead">
-      <h2>research grants</h2>
+      <h2 data-ja="研究費">research grants</h2>
     </div>
     <div class="dk-line">
       <time>2026 – 2028</time>
       <div>
-        <a href="https://kaken.nii.ac.jp/grant/KAKENHI-PROJECT-26K17643/"
+        <a href="https://kaken.nii.ac.jp/grant/KAKENHI-PROJECT-26K17643/" data-ja="酸化物メタセシスと低次元逆ペロブスカイトによる新規窒化物の探索"
           >Oxide metathesis and low-dimensional antiperovskites for exploring new nitrides</a
         ><br /><span class="dk-small">JSPS KAKENHI · 26K17643</span>
       </div>
@@ -57,46 +64,48 @@ nav_order: 4
     <div class="dk-line">
       <time>2024 – 2026</time>
       <div>
-        <a href="https://kaken.nii.ac.jp/grant/KAKENHI-PROJECT-24K17756/">Non-reductive synthesis of layered perovskite oxyhydrides</a><br /><span
-          class="dk-small"
-          >JSPS KAKENHI · 24K17756</span
-        >
+        <a href="https://kaken.nii.ac.jp/grant/KAKENHI-PROJECT-24K17756/" data-ja="層状ペロブスカイト酸水素化物の非還元的合成"
+          >Non-reductive synthesis of layered perovskite oxyhydrides</a
+        ><br /><span class="dk-small">JSPS KAKENHI · 24K17756</span>
       </div>
     </div>
     <div class="dk-line">
       <time>2021 – 2023</time>
       <div>
-        <a href="https://kaken.nii.ac.jp/grant/KAKENHI-PROJECT-21K20556/">Layered oxyhalide photocatalysts with thick fluorite layers</a><br /><span
-          class="dk-small"
-          >JSPS KAKENHI · 21K20556</span
-        >
+        <a href="https://kaken.nii.ac.jp/grant/KAKENHI-PROJECT-21K20556/" data-ja="厚い蛍石層をもつ層状酸ハロゲン化物光触媒"
+          >Layered oxyhalide photocatalysts with thick fluorite layers</a
+        ><br /><span class="dk-small">JSPS KAKENHI · 21K20556</span>
       </div>
     </div>
     <div class="dk-sectionhead">
-      <h2>awards</h2>
+      <h2 data-ja="受賞">awards</h2>
     </div>
     <div class="dk-line">
-      <time>Sep 2020</time>
-      <div>Best Presentation Award, 33rd Fall Meeting of the Ceramic Society of Japan</div>
+      <time data-ja="2020年9月">Sep 2020</time>
+      <div data-ja="日本セラミックス協会 第33回秋季シンポジウム 優秀講演賞">
+        Best Presentation Award, 33rd Fall Meeting of the Ceramic Society of Japan
+      </div>
     </div>
     <div class="dk-line">
-      <time>Jan 2019</time>
-      <div>Research Proposal Award, 5th Young Researchers’ School on Mixed Anions</div>
+      <time data-ja="2019年1月">Jan 2019</time>
+      <div data-ja="第5回 複合アニオン若手スクール 研究提案賞">Research Proposal Award, 5th Young Researchers’ School on Mixed Anions</div>
     </div>
     <div class="dk-line">
-      <time>Mar 2018</time>
-      <div>Dean’s Award, Graduate School of Engineering, Kyoto University · Science outreach</div>
+      <time data-ja="2018年3月">Mar 2018</time>
+      <div data-ja="京都大学大学院工学研究科長賞（科学アウトリーチ活動）">
+        Dean’s Award, Graduate School of Engineering, Kyoto University · Science outreach
+      </div>
     </div>
     <div class="dk-line">
-      <time>May 2017</time>
-      <div>Poster Award, 1st Young Researchers’ School on Mixed Anions</div>
+      <time data-ja="2017年5月">May 2017</time>
+      <div data-ja="第1回 複合アニオン若手スクール ポスター賞">Poster Award, 1st Young Researchers’ School on Mixed Anions</div>
     </div>
     <div class="dk-sectionhead">
-      <h2>professional memberships</h2>
+      <h2 data-ja="所属学会">professional memberships</h2>
     </div>
     <div class="dk-line">
-      <time>Japan</time>
-      <div>The Chemical Society of Japan<br />The Ceramic Society of Japan</div>
+      <time data-ja="Japan">Japan</time>
+      <div data-ja="日本化学会&lt;br /&gt;日本セラミックス協会">The Chemical Society of Japan<br />The Ceramic Society of Japan</div>
     </div>
   </div>
 </div>

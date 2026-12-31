@@ -7,27 +7,40 @@ nav_order: 5
 ---
 
 <link rel="stylesheet" href="/assets/css/kato.css" />
+<script src="/assets/js/kato-language.js" defer></script>
 <div class="dk">
-  <h1>contact</h1>
+  <div class="dk-language" role="group" aria-label="Language / 言語" hidden>
+    <button type="button" data-language="ja" lang="ja" aria-pressed="false">日本語</button>
+    <span aria-hidden="true">/</span>
+    <button type="button" data-language="en" lang="en" aria-pressed="true">English</button>
+  </div>
+  <h1 data-ja="連絡先">contact</h1>
   <p class="dk-intro">Daichi Kato &nbsp;·&nbsp; 加藤 大地</p>
   <div class="dk-contact">
     <div>
-      <h2>laboratory</h2>
-      <address>
+      <h2 data-ja="研究室">laboratory</h2>
+      <address
+        data-ja='京都大学大学院工学研究科&lt;br /&gt;化学系&lt;br /&gt;&lt;a href="https://www.ehcc.kyoto-u.ac.jp/eh10/"&gt;陰山研究室&lt;/a&gt;'
+      >
         <a href="https://www.ehcc.kyoto-u.ac.jp/eh10/">Kageyama Laboratory</a><br />Division of Chemical Science and Engineering<br />Graduate School
         of Engineering, Kyoto University
       </address>
-      <p lang="ja">京都大学大学院工学研究科 陰山研究室</p>
-      <p><a href="https://www.kyoto-u.ac.jp/en/access/katsura-campus">Katsura Campus map ↗</a></p>
+      <p lang="ja" data-en-only>京都大学大学院工学研究科 陰山研究室</p>
+      <p><a href="https://www.kyoto-u.ac.jp/en/access/katsura-campus" data-ja="桂キャンパスへのアクセス ↗">Katsura Campus map ↗</a></p>
     </div>
     <div>
-      <h2>get in touch</h2>
-      <p>For my current email address, see the <a href="https://www.ehcc.kyoto-u.ac.jp/eh10/members/">laboratory staff directory ↗</a>.</p>
+      <h2 data-ja="お問い合わせ">get in touch</h2>
+      <p
+        data-ja='メールアドレスは&lt;a href="https://www.ehcc.kyoto-u.ac.jp/eh10/members/"&gt;研究室の教員・スタッフ一覧 ↗&lt;/a&gt;をご覧ください。'
+      >
+        For my current email address, see the <a href="https://www.ehcc.kyoto-u.ac.jp/eh10/members/">laboratory staff directory ↗</a>.
+      </p>
       <p>
         <a href="https://scholar.google.com/citations?user=vPZDR5AAAAAJ">Google Scholar ↗</a><br /><a href="https://orcid.org/0000-0002-1600-4095"
           >ORCID ↗</a
         ><br /><a href="https://researchmap.jp/katodaichi_research">researchmap ↗</a><br /><a
           href="https://kdb.iimc.kyoto-u.ac.jp/profile/en.c0f78f1fd0368902.html"
+          data-ja="京都大学 研究者情報 ↗"
           >Kyoto University profile ↗</a
         >
       </p>

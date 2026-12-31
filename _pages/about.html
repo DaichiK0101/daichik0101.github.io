@@ -5,28 +5,39 @@ permalink: /
 ---
 
 <link rel="stylesheet" href="/assets/css/kato.css" />
+<script src="/assets/js/kato-language.js" defer></script>
 <div class="dk">
+  <div class="dk-language" role="group" aria-label="Language / 言語" hidden>
+    <button type="button" data-language="ja" lang="ja" aria-pressed="false">日本語</button>
+    <span aria-hidden="true">/</span>
+    <button type="button" data-language="en" lang="en" aria-pressed="true">English</button>
+  </div>
   <section class="dk-bio">
     <figure>
       <img src="/assets/img/daichi-kato.jpg" width="795" height="1000" class="dk-portrait" alt="Daichi Kato" />
     </figure>
     <div>
       <h1>Daichi Kato<span class="dk-kanji" lang="ja">加藤 大地</span></h1>
-      <p class="dk-role">
+      <p class="dk-role" data-ja='京都大学大学院工学研究科&lt;br /&gt;&lt;a href="https://www.ehcc.kyoto-u.ac.jp/eh10/"&gt;陰山研究室&lt;/a&gt; 助教'>
         Assistant Professor, <a href="https://www.ehcc.kyoto-u.ac.jp/eh10/">Kageyama Laboratory</a><br />Graduate School of Engineering, Kyoto
         University
       </p>
-      <p>
+      <p
+        data-ja="固体化学を専門としています。可視光の吸収やフッ化物イオンの伝導など、材料の機能が結晶中のアニオン（陰イオン）の配列によってどのように決まるのかを研究しています。"
+      >
         I am a solid-state chemist. I study how the arrangement of anions in a crystal determines what the material can do, from absorbing visible
         light to transporting fluoride ions.
       </p>
-      <p>
+      <p
+        data-ja='共同研究者とともに、高圧合成や低温での化学反応を、回折測定や電子構造計算と組み合わせています。これらの手法を用いて、&lt;a href="/research/"&gt;複合アニオン化合物&lt;/a&gt;を層ごとに設計しています。'
+      >
         My collaborators and I combine high-pressure synthesis and low-temperature chemical reactions with diffraction and electronic structure
         calculations. We use these tools to design <a href="/research/">mixed-anion compounds</a> one layer at a time.
       </p>
       <div class="dk-links">
         <a href="/contact/"
-          ><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 4h20v16H2zm2 2 8 6 8-6zm0 12h16V9l-8 6-8-6z" fill-rule="evenodd" /></svg>Contact</a
+          ><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 4h20v16H2zm2 2 8 6 8-6zm0 12h16V9l-8 6-8-6z" fill-rule="evenodd" /></svg
+          ><span data-ja="連絡先">Contact</span></a
         ><a href="https://scholar.google.com/citations?user=vPZDR5AAAAAJ"
           ><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M0 9 12 2l12 7-12 7zM5 13v5q7 6 14 0v-5l-7 4zm16-2h1v8h-1z" /></svg>Google Scholar</a
         ><a href="https://orcid.org/0000-0002-1600-4095"
@@ -43,26 +54,32 @@ permalink: /
   </section>
   <section class="dk-section">
     <div class="dk-sectionhead">
-      <h2>news</h2>
-      <a href="/news/">All news →</a>
+      <h2 data-ja="お知らせ">news</h2>
+      <a href="/news/" data-ja="お知らせ一覧 →">All news →</a>
     </div>
     <div class="dk-line">
-      <time>Jul 2026</time>
-      <div>
+      <time data-ja="2026年7月">Jul 2026</time>
+      <div
+        data-ja='&lt;a href="https://doi.org/10.1002/anie.2915160"&gt;異なる厚さの蛍石層を組み合わせた結晶におけるフッ化物イオン伝導&lt;/a&gt;の研究が、&lt;i&gt;Angewandte Chemie&lt;/i&gt;にオンライン掲載されました。'
+      >
         Our study of <a href="https://doi.org/10.1002/anie.2915160">fluoride transport in intergrown fluorite slabs</a> appeared online in
         <i>Angewandte Chemie</i>.
       </div>
     </div>
     <div class="dk-line">
-      <time>Jun 2026</time>
-      <div>
+      <time data-ja="2026年6月">Jun 2026</time>
+      <div
+        data-ja='&lt;a href="https://doi.org/10.1021/acs.inorgchem.6c02132"&gt;酸化還元を伴わない層状酸水素化物の合成法&lt;/a&gt;を&lt;i&gt;Inorganic Chemistry&lt;/i&gt;に報告しました。'
+      >
         We reported a <a href="https://doi.org/10.1021/acs.inorgchem.6c02132">redox-neutral route to layered oxyhydrides</a> in
         <i>Inorganic Chemistry</i>.
       </div>
     </div>
     <div class="dk-line">
-      <time>Apr 2026</time>
-      <div>
+      <time data-ja="2026年4月">Apr 2026</time>
+      <div
+        data-ja='酸化物メタセシスと低次元逆ペロブスカイト窒化物に関する&lt;a href="https://kaken.nii.ac.jp/grant/KAKENHI-PROJECT-26K17643/"&gt;科研費の研究課題&lt;/a&gt;を開始しました。'
+      >
         I started a <a href="https://kaken.nii.ac.jp/grant/KAKENHI-PROJECT-26K17643/">KAKENHI project</a> on oxide metathesis and low-dimensional
         antiperovskite nitrides.
       </div>
@@ -70,8 +87,8 @@ permalink: /
   </section>
   <section class="dk-section">
     <div class="dk-sectionhead">
-      <h2>selected publications</h2>
-      <a href="/publications/">All publications →</a>
+      <h2 data-ja="主な論文">selected publications</h2>
+      <a href="/publications/" data-ja="論文一覧 →">All publications →</a>
     </div>
     <article class="dk-work">
       <img src="/assets/img/slabs.svg" alt="" width="260" height="180" />

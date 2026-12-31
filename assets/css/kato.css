@@ -39,6 +39,58 @@ html.dark {
 .dk * {
   box-sizing: border-box;
 }
+.dk-language {
+  display: flex;
+  align-items: center;
+  flex-shrink: 0;
+  gap: 8px;
+  margin-right: 20px;
+  color: var(--dk-muted);
+  font-size: 14px;
+}
+.dk-language[hidden],
+.dk [data-en-only][hidden] {
+  display: none !important;
+}
+.dk-language button {
+  appearance: none;
+  border: 0;
+  border-bottom: 2px solid transparent;
+  border-radius: 0;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  padding: 6px 3px;
+  cursor: pointer;
+}
+.dk-language button[aria-pressed="true"] {
+  color: var(--dk-accent);
+  border-bottom-color: currentColor;
+}
+.dk-language button:focus-visible {
+  outline: 2px solid var(--dk-accent);
+  outline-offset: 3px;
+}
+@media (min-width: 576px) and (max-width: 900px) {
+  #navbar .navbar-toggler-main {
+    display: block;
+  }
+  #navbar .navbar-collapse-main {
+    display: none !important;
+    flex-basis: 100%;
+    width: 100%;
+    text-align: left;
+  }
+  #navbar .navbar-collapse-main.show {
+    display: flex !important;
+  }
+  #navbar .navbar-menu-list {
+    flex-direction: column;
+    align-items: flex-start;
+    width: 100%;
+    margin-left: 0;
+  }
+}
 .dk h1,
 .dk h2,
 .dk h3,
