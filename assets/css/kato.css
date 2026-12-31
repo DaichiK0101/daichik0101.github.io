@@ -76,13 +76,18 @@ html.dark {
     display: block;
   }
   #navbar .navbar-collapse-main {
-    display: none !important;
     flex-basis: 100%;
     width: 100%;
     text-align: left;
   }
-  #navbar .navbar-collapse-main.show {
-    display: flex !important;
+  /* Keep these overrides in the theme's layer so its important rules respect specificity. */
+  @layer components {
+    #navbar .navbar-collapse-main {
+      display: none !important;
+    }
+    #navbar .navbar-collapse-main.show {
+      display: flex !important;
+    }
   }
   #navbar .navbar-menu-list {
     flex-direction: column;

@@ -9,7 +9,7 @@
     [...document.querySelectorAll("[data-ja] a[href]")].map((link) => [
       link.getAttribute("href"),
       { target: link.getAttribute("target"), rel: link.getAttribute("rel") },
-    ]),
+    ])
   );
   const originalTitle = document.title;
   const labels = {
