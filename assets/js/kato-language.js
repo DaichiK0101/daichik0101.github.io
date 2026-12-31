@@ -4,6 +4,9 @@
 
   const storageKey = "dk-language";
   const validLanguage = (value) => value === "ja" || value === "en";
+  document.querySelectorAll("#navbar .navbar-brand").forEach((element) => {
+    element.dataset.ja = "加藤大地";
+  });
   const originalContent = new Map([...document.querySelectorAll("[data-ja]")].map((element) => [element, element.innerHTML]));
   const originalLinkAttributes = new Map(
     [...document.querySelectorAll("[data-ja] a[href]")].map((link) => [
@@ -30,7 +33,7 @@
     while (walker.nextNode()) {
       const node = walker.currentNode;
       const label = node.textContent.trim();
-      if (labels[label] || label.includes("Kyoto University")) translatedNodes.set(node, node.textContent);
+      if (labels[label] || label.includes("Kyoto University") || label.includes("Daichi Kato")) translatedNodes.set(node, node.textContent);
     }
   });
 
@@ -77,7 +80,7 @@
     });
     translatedNodes.forEach((english, node) => {
       const key = english.trim();
-      const japanese = labels[key] || key.replace("Kyoto University", "京都大学");
+      const japanese = labels[key] || key.replace("Kyoto University", "京都大学").replace("Daichi Kato", "加藤大地");
       node.textContent = language === "ja" ? english.replace(key, japanese) : english;
     });
     document.querySelectorAll("[data-language]").forEach((button) => {
@@ -96,7 +99,9 @@
     });
     document.title =
       language === "ja"
-        ? originalTitle.replace(/^(about|research|publications|talks|CV|contact|news)(?=\s*\|)/, (key) => labels[key])
+        ? originalTitle
+            .replace(/^(about|research|publications|talks|CV|contact|news)(?=\s*\|)/, (key) => labels[key])
+            .replace("Daichi Kato", "加藤大地")
         : originalTitle;
     if (remember) {
       try {
