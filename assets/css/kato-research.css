@@ -1,0 +1,61 @@
+.dk-research .dk-research-overview h2 {
+  margin-bottom: 20px;
+  font-size: 28px;
+  line-height: 1.4;
+}
+.dk-research .dk-research-article {
+  margin-top: 34px;
+  padding-top: 30px;
+  border-top: 1px solid var(--dk-line);
+}
+.dk-research .dk-research-article::after {
+  display: block;
+  clear: both;
+  content: "";
+}
+.dk-research .dk-research-article h2 {
+  margin-bottom: 24px;
+  font-size: 25px;
+  font-weight: 550;
+  line-height: 1.4;
+}
+.dk-research .dk-research-figure {
+  margin: 26px auto 0;
+  max-width: 100%;
+}
+.dk-research .dk-research-figure img {
+  display: block;
+  width: 100%;
+  height: auto;
+  background: #fff;
+}
+.dk-research .dk-research-figure figcaption {
+  margin-top: 10px;
+  color: var(--dk-muted);
+  font-size: 13px;
+  line-height: 1.6;
+  text-align: center;
+}
+.dk-research .dk-research-water {
+  float: right;
+  width: 32%;
+  max-width: 320px;
+  margin: 0 0 20px 28px;
+}
+.dk-research .dk-research-bands {
+  clear: both;
+  padding-top: 8px;
+}
+@media (max-width: 600px) {
+  .dk-research .dk-research-overview h2 {
+    font-size: 24px;
+  }
+  .dk-research .dk-research-article h2 {
+    font-size: 23px;
+  }
+  .dk-research .dk-research-water {
+    float: none;
+    width: 85%;
+    margin: 0 auto 24px;
+  }
+}
