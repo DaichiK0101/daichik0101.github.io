@@ -51,7 +51,7 @@
   }
 
   function updateLinks() {
-    const routes = new Set(["/", "/research/", "/publications/", "/talks/", "/cv/", "/news/", "/contact/"]);
+    const routes = new Set(["/", "/research/", "/publications/", "/talks/", "/cv/", "/materials/", "/news/", "/contact/"]);
     document.querySelectorAll("a[href]").forEach((link) => {
       const href = link.getAttribute("href");
       if (!href || href.startsWith("#")) return;
