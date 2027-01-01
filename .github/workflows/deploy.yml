@@ -60,10 +60,19 @@ jobs:
         run: |
           test -s _site/index.html
           grep -q 'Daichi' _site/index.html
-          for page in research publications talks cv contact news; do
+          for page in research publications talks cv materials contact news; do
             test -s "_site/$page/index.html"
           done
           grep -q '10.1002/anie.2915160' _site/publications/index.html
+      - name: Export Material collection preview
+        run: python3 .github/scripts/export-material-preview.py
+      - name: Save standalone preview
+        uses: actions/upload-artifact@v7
+        with:
+          name: Material-collection-preview
+          path: .preview/Material-collection-preview.html
+          retention-days: 7
+          if-no-files-found: error
       - name: Save site for review
         uses: actions/upload-artifact@v7
         with:
